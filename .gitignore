@@ -1,0 +1,13 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+build/
+tests/.build/
+reference/
+surveys/
+analysis/
+toolchain/
+__pycache__/
+*.pyc
+.DS_Store
+dist/*
+!dist/entryevo-guidance-persist/
+core
